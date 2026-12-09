@@ -262,6 +262,42 @@
       "file": "dips.png",
       "category": "gym",
       "approved": false
+    },
+    {
+      "id": "dbfly",
+      "file": "dbfly.png",
+      "category": "home",
+      "approved": false
+    },
+    {
+      "id": "arnold",
+      "file": "arnold.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "reardelt",
+      "file": "reardelt.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "cablelat",
+      "file": "cablelat.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "bbcurl",
+      "file": "bbcurl.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "hammer",
+      "file": "hammer.png",
+      "category": "gym",
+      "approved": false
     }
   ]
 }
