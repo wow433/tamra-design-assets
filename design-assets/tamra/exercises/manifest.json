@@ -1,0 +1,195 @@
+{
+  "status": "draft_pending_qualified_trainer_review",
+  "note": "All illustrations are AI-generated and not validated as exercise instruction. Integrate only after human trainer approval for each asset.",
+  "width": 1536,
+  "height": 1024,
+  "brand": "TAMRA sportswear",
+  "assets": [
+    {
+      "id": "squat",
+      "file": "squat.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "legpress",
+      "file": "legpress.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "rdl",
+      "file": "rdl.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "legcurl",
+      "file": "legcurl.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "legext",
+      "file": "legext.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "lunge",
+      "file": "lunge.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "hipthrust",
+      "file": "hipthrust.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "calf",
+      "file": "calf.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "bench",
+      "file": "bench.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "incdb",
+      "file": "incdb.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "ohp",
+      "file": "ohp.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "row",
+      "file": "row.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "latpull",
+      "file": "latpull.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "dbrow",
+      "file": "dbrow.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "lateral",
+      "file": "lateral.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "facepull",
+      "file": "facepull.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "curl",
+      "file": "curl.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "pushdown",
+      "file": "pushdown.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "legraise",
+      "file": "legraise.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "gsquat",
+      "file": "gsquat.png",
+      "category": "home",
+      "approved": false
+    },
+    {
+      "id": "splitsq",
+      "file": "splitsq.png",
+      "category": "home",
+      "approved": false
+    },
+    {
+      "id": "dbrdl",
+      "file": "dbrdl.png",
+      "category": "home",
+      "approved": false
+    },
+    {
+      "id": "glutebr",
+      "file": "glutebr.png",
+      "category": "home",
+      "approved": false
+    },
+    {
+      "id": "pushup",
+      "file": "pushup.png",
+      "category": "home",
+      "approved": false
+    },
+    {
+      "id": "floorpress",
+      "file": "floorpress.png",
+      "category": "home",
+      "approved": false
+    },
+    {
+      "id": "pike",
+      "file": "pike.png",
+      "category": "home",
+      "approved": false
+    },
+    {
+      "id": "bandpull",
+      "file": "bandpull.png",
+      "category": "home",
+      "approved": false
+    },
+    {
+      "id": "chairdip",
+      "file": "chairdip.png",
+      "category": "home",
+      "approved": false
+    },
+    {
+      "id": "plank",
+      "file": "plank.png",
+      "category": "home",
+      "approved": false
+    },
+    {
+      "id": "deadbug",
+      "file": "deadbug.png",
+      "category": "home",
+      "approved": false
+    },
+    {
+      "id": "climbers",
+      "file": "climbers.png",
+      "category": "home",
+      "approved": false
+    }
+  ]
+}
