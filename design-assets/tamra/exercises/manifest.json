@@ -370,6 +370,24 @@
       "file": "cablecrunch.png",
       "category": "gym",
       "approved": false
+    },
+    {
+      "id": "crunch",
+      "file": "crunch.png",
+      "category": "home",
+      "approved": false
+    },
+    {
+      "id": "bicycle",
+      "file": "bicycle.png",
+      "category": "home",
+      "approved": false
+    },
+    {
+      "id": "abwheel",
+      "file": "abwheel.png",
+      "category": "home",
+      "approved": false
     }
   ]
 }
