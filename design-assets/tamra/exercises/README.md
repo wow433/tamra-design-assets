@@ -1,6 +1,6 @@
-# Tamra exercise artwork — 55 drafts
+# Tamra exercise artwork — 61 drafts
 
-All 55 exercise PNGs are 1536 × 1024. Original collection: gym 19; home 12. Additional Coach Tamra collection: 24. The approved visual reference is in `character-reference.png` (appearance approved, not exercise technique). Each exercise uses the premium gold TAMRA apparel mark rather than the app icon. Some generated equipment also bears an emblem or varies between panels; do not treat the render as a validated depiction.
+All 61 exercise PNGs are 1536 × 1024. Original collection: gym 19; home 12. Additional Coach Tamra collection: 30. The approved visual reference is in `character-reference.png` (appearance approved, not exercise technique). Each exercise uses the premium gold TAMRA apparel mark rather than the app icon. Some generated equipment also bears an emblem or varies between panels; do not treat the render as a validated depiction.
 
 ## Safety and review gate
 
@@ -73,3 +73,9 @@ These images are AI-generated draft artwork, not professionally reviewed exercis
 - ohext.png
 - dbohext.png
 - diamond.png
+- hacksquat.png
+- stepup.png
+- slegcurl.png
+- kickback.png
+- seatedcalf.png
+- cablecrunch.png

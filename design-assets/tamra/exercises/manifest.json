@@ -334,6 +334,42 @@
       "file": "diamond.png",
       "category": "home",
       "approved": false
+    },
+    {
+      "id": "hacksquat",
+      "file": "hacksquat.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "stepup",
+      "file": "stepup.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "slegcurl",
+      "file": "slegcurl.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "kickback",
+      "file": "kickback.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "seatedcalf",
+      "file": "seatedcalf.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "cablecrunch",
+      "file": "cablecrunch.png",
+      "category": "gym",
+      "approved": false
     }
   ]
 }
