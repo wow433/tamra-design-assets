@@ -226,6 +226,42 @@
       "file": "hyperext.png",
       "category": "gym",
       "approved": false
+    },
+    {
+      "id": "superman",
+      "file": "superman.png",
+      "category": "home",
+      "approved": false
+    },
+    {
+      "id": "dbpullover",
+      "file": "dbpullover.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "dbbench",
+      "file": "dbbench.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "cablefly",
+      "file": "cablefly.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "pecdeck",
+      "file": "pecdeck.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "dips",
+      "file": "dips.png",
+      "category": "gym",
+      "approved": false
     }
   ]
 }
