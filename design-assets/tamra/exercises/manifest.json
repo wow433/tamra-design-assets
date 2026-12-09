@@ -298,6 +298,42 @@
       "file": "hammer.png",
       "category": "gym",
       "approved": false
+    },
+    {
+      "id": "preacher",
+      "file": "preacher.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "inclinecurl",
+      "file": "inclinecurl.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "skull",
+      "file": "skull.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "ohext",
+      "file": "ohext.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "dbohext",
+      "file": "dbohext.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "diamond",
+      "file": "diamond.png",
+      "category": "home",
+      "approved": false
     }
   ]
 }
