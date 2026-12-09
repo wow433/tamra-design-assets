@@ -190,6 +190,42 @@
       "file": "climbers.png",
       "category": "home",
       "approved": false
+    },
+    {
+      "id": "pullup",
+      "file": "pullup.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "bbrow",
+      "file": "bbrow.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "tbar",
+      "file": "tbar.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "chestrow",
+      "file": "chestrow.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "straightpull",
+      "file": "straightpull.png",
+      "category": "gym",
+      "approved": false
+    },
+    {
+      "id": "hyperext",
+      "file": "hyperext.png",
+      "category": "gym",
+      "approved": false
     }
   ]
 }

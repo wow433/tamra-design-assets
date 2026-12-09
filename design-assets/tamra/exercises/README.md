@@ -1,6 +1,6 @@
-# Tamra exercise artwork — 31 drafts
+# Tamra exercise artwork — 37 drafts
 
-All 31 exercise PNGs are 1536 × 1024. Gym: 19; home: 12. The approved visual reference is in `character-reference.png` (appearance approved, not exercise technique). Each exercise uses the premium gold TAMRA apparel mark rather than the app icon. Some generated equipment also bears an emblem or varies between panels; do not treat the render as a validated depiction.
+All 37 exercise PNGs are 1536 × 1024. Original collection: gym 19; home 12. Additional Coach Tamra collection: 6. The approved visual reference is in `character-reference.png` (appearance approved, not exercise technique). Each exercise uses the premium gold TAMRA apparel mark rather than the app icon. Some generated equipment also bears an emblem or varies between panels; do not treat the render as a validated depiction.
 
 ## Safety and review gate
 
@@ -47,3 +47,11 @@ These images are AI-generated draft artwork, not professionally reviewed exercis
 - plank.png
 - deadbug.png
 - climbers.png
+
+## Additional Coach Tamra exercises
+- pullup.png
+- bbrow.png
+- tbar.png
+- chestrow.png
+- straightpull.png
+- hyperext.png
